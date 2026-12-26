@@ -677,7 +677,6 @@
     list-style: none;
     padding-block: var(--space-2xs);
   }
-  .faq__question::-webkit-details-marker { display: none; }
   .faq__question::before {
     content: "▸";
     display: inline-block;
